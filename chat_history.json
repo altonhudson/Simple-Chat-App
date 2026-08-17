@@ -1,0 +1,32 @@
+[
+  {
+    "sender": "alton",
+    "message": "Hello, is anyone here?",
+    "timestamp": "2026-08-16 22:36:19"
+  },
+  {
+    "sender": "alton",
+    "message": "Seems like I'm alone for now.",
+    "timestamp": "2026-08-16 22:36:44"
+  },
+  {
+    "sender": "john",
+    "message": "Hello there, Alton.",
+    "timestamp": "2026-08-16 22:37:20"
+  },
+  {
+    "sender": "alton",
+    "message": "Hey, John. I'm glad I'm not alone anymore. How are you?",
+    "timestamp": "2026-08-16 22:37:42"
+  },
+  {
+    "sender": "john",
+    "message": "I'm doing pretty good. How about yourself?",
+    "timestamp": "2026-08-16 22:37:56"
+  },
+  {
+    "sender": "john",
+    "message": "Hey Alton, it was nice chatting with, but I have to go.",
+    "timestamp": "2026-08-16 22:38:23"
+  }
+]
